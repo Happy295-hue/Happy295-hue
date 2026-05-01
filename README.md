@@ -1,5 +1,15 @@
 # 💫 About Me:
-Hi, I’m Harshit Saraf 👋<br>A PGDM Business Analytics student with a commerce background, learning and building at the intersection of data, analytics and AI. I enjoy working with Python and SQL to analyze data, build beginner to intermediate machine learning models and create interactive dashboards that turn insights into clear business stories.<br><br>I have hands-on experience through projects and internships, where I worked with Generative AI, LLMs, Streamlit and visualization tools to build practical solutions like an AI-driven audiobook platform and a sectorial analysis of Indian states. I use GitHub to document my learning, share analytics and ML projects and improve my problem solving skills step by step.<br><br>🔧 Tools & Tech: Python | SQL | Power BI | Tableau | Looker Studio | MongoDB | Streamlit<br>📊 Focus Areas: Data Visualization | Machine Learning | Predictive Analytics | GenAI Applications<br>🚀 Currently Learning: Model improvement, real-world ML use cases, and scalable analytics workflows
+## 👋 Hi, I’m Harshit Saraf  
+
+A PGDM Business Analytics postgraduate with a commerce background, focused on turning data into meaningful business insights. I work with Python and SQL to analyze datasets, build analytical models and create dashboards that communicate insights clearly.
+
+I have hands-on experience through projects and internships, working on real-world datasets across finance and economic domains. My work includes building predictive models, performing sectoral analysis, and developing dashboards to support data-driven decision-making.
+
+I use GitHub to showcase my projects, document my learning, and continuously improve my analytical and problem-solving skills.
+
+🔧 **Tools & Tech:** Python | SQL | Power BI | Tableau | Looker Studio | MongoDB | Streamlit  
+📊 **Focus Areas:** Data Analysis | Data Visualization | Predictive Analytics  
+🚀 **Currently Learning:** Advanced SQL, model optimization, and real-world analytics use cases  
 
 
 ## 🌐 Socials:
